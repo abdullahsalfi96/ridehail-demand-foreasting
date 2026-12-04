@@ -8,7 +8,7 @@ Works on Windows, macOS and Linux. Commands are the same unless noted.
 2. Create a free account at https://github.com if you do not have one.
 3. Tell Git who you are (use the same email as your GitHub account):
    ```bash
-   git config --global user.name  "Abdullah Salfi"
+   git config --global user.name  "Your Name"
    git config --global user.email "you@example.com"
    git config --global init.defaultBranch main
    ```
