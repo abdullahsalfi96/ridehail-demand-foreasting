@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+*.egg-info/
+.ipynb_checkpoints/
+# raw data is large - never commit it (see README for download links)
+data/*
+!data/.gitkeep
+*.parquet
+*.csv.gz
+.DS_Store
+venv/
+.venv/
+*.parquet
+*.zip
+_pycache_/
+.pytest_cache/

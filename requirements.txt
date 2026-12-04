@@ -1,0 +1,8 @@
+numpy>=1.26
+scipy>=1.11
+pandas>=2.1
+matplotlib>=3.8
+# only needed to read real NYC TLC parquet files:
+pyarrow>=14
+# tests:
+pytest>=8
